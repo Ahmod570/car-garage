@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Garage</title> 
+  <link rel="stylesheet" href="./tailwind.config.js">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-gray-900 text-white flex flex-col min-h-screen">
+
+  <!-- Navbar -->
+  <nav class="bg-black flex justify-between items-center px-6 py-4 shadow-md">
+    <!-- Logo -->
+    <div class="flex items-center space-x-2">
+      <i data-lucide="car" class="w-8 h-8 text-white"></i>
+      <span class="text-xl font-bold">Car Garage</span>
+    </div>
+    <!-- Buttons -->
+    <div class="flex space-x-4">
+      <button class="px-4 py-2 bg-gray-800 rounded-lg hover:bg-gray-700">Contact</button>
+      <button class="px-4 py-2 bg-gray-800 rounded-lg hover:bg-gray-700">Buy</button>
+      <button class="px-4 py-2 bg-gray-800 rounded-lg hover:bg-gray-700">Fix</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="flex-1 bg-gray-800 flex flex-col justify-center items-center relative py-16">
+    <h1 class="text-4xl font-bold mb-10">Welcome to Car Garage</h1>
+    
+    <!-- Cards -->
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 max-w-4xl">
+      <div class="bg-gray-700 p-6 rounded-2xl shadow-lg text-center">
+        <i data-lucide="phone-call" class="w-10 h-10 mx-auto mb-4"></i>
+        <h2 class="text-xl font-semibold">Contact Us</h2>
+        <p class="text-gray-300">Reach us anytime for inquiries or support.</p>
+      </div>
+      <div class="bg-gray-700 p-6 rounded-2xl shadow-lg text-center">
+        <i data-lucide="shopping-cart" class="w-10 h-10 mx-auto mb-4"></i>
+        <h2 class="text-xl font-semibold">Buy Cars</h2>
+        <p class="text-gray-300">Choose from our wide selection of vehicles.</p>
+      </div>
+      <div class="bg-gray-700 p-6 rounded-2xl shadow-lg text-center">
+        <i data-lucide="wrench" class="w-10 h-10 mx-auto mb-4"></i>
+        <h2 class="text-xl font-semibold">Fix & Service</h2>
+        <p class="text-gray-300">Reliable repair and maintenance service.</p>
+      </div>
+    </div>
+
+    <!-- Social Icons Left Side -->
+    <div class="absolute left-4 bottom-6 flex flex-col space-y-4">
+      <a href="#" class="hover:text-blue-500"><i data-lucide="facebook" class="w-6 h-6"></i></a>
+      <a href="#" class="hover:text-green-500"><i data-lucide="phone" class="w-6 h-6"></i></a>
+      <a href="#" class="hover:text-sky-400"><i data-lucide="send" class="w-6 h-6"></i></a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black py-6 text-center">
+    <div class="flex justify-center space-x-6 mb-4">
+      <i data-lucide="facebook" class="w-6 h-6 hover:text-blue-500"></i>
+      <i data-lucide="phone" class="w-6 h-6 hover:text-green-500"></i>
+      <i data-lucide="send" class="w-6 h-6 hover:text-sky-400"></i>
+    </div>
+    <p>Contact: <span class="font-bold">01613277614</span></p>
+  </footer>
+
+  <!-- Activate Lucide Icons -->
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
